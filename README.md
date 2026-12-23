@@ -4,7 +4,7 @@
 
 A JizzyOS-inspired theme for [Omarchy](https://omarchy.org/), bringing a retro-futuristic, cyberpunk aesthetic to your Linux desktop.
 
-!\[JizzyOS Theme Preview](preview.png)
+![JizzyOS Theme Preview](preview.png)
 
 ## About JizzyOS
 
