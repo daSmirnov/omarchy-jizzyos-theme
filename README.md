@@ -10,7 +10,7 @@ A JizzyOS-inspired theme for [Omarchy](https://omarchy.org/), bringing a retro-f
 
 JizzyOS is a future vibe-coded operating system envisioned by Szymon Niemczyk, pioneering the next generation of desktop computing.
 
-Development is currently in its most ambitious phase: thinking about starting development.
+Development is currently in its most ambitious phase: *thinking about starting development*.
 
 Whilst Szymon hasn't quite got around to building the operating system itself, there's no reason why the rest of us should have to wait to experience its aesthetic.
 
@@ -45,7 +45,7 @@ Alternatively, use the Omarchy theme installation menu and enter the repository 
 * \[ ] Vibe-codes an entire operating system.
 * \[ ] Revolutionise desktop computing.
 
-No release date has been announced. Please do not rush the creative process.
+No release date has been announced.
 
 ## Credits
 
